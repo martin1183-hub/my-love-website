@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/my-love-website/static/css/main.6365613c.css",
+    "main.js": "/my-love-website/static/js/main.5d4fe672.js",
+    "static/js/453.07ca3559.chunk.js": "/my-love-website/static/js/453.07ca3559.chunk.js",
+    "static/media/pic2.jpg": "/my-love-website/static/media/pic2.b993d9bbeab0ecb6e2de.jpg",
+    "static/media/pic1.jpg": "/my-love-website/static/media/pic1.f8d8e57c96e779104001.jpg",
+    "index.html": "/my-love-website/index.html",
+    "main.6365613c.css.map": "/my-love-website/static/css/main.6365613c.css.map",
+    "main.5d4fe672.js.map": "/my-love-website/static/js/main.5d4fe672.js.map",
+    "453.07ca3559.chunk.js.map": "/my-love-website/static/js/453.07ca3559.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6365613c.css",
+    "static/js/main.5d4fe672.js"
+  ]
+}
